@@ -2,6 +2,10 @@
 __pycache__/
 *.py[codz]
 *$py.class
+dataset
+notebook
+etc
+
 
 # C extensions
 *.so
